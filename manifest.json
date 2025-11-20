@@ -1,0 +1,38 @@
+{
+  "name": "LuaQuest - Learn Lua for Roblox",
+  "short_name": "LuaQuest",
+  "description": "Interactive platform to learn Lua programming and Roblox game development",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#4A90E2",
+  "background_color": "#0F1419",
+  "icons": [
+    {
+      "src": "/Pfp2.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/Pfp2.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["education", "games", "productivity"],
+  "screenshots": [
+    {
+      "src": "/Pfp2.png",
+      "sizes": "540x720",
+      "type": "image/png"
+    },
+    {
+      "src": "/Pfp2.png",
+      "sizes": "1080x1440",
+      "type": "image/png"
+    }
+  ]
+}

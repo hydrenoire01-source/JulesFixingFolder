@@ -1,0 +1,1311 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-M8DND2P8');</script>
+    <!-- End Google Tag Manager -->
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn Lua programming for Roblox games. Interactive coding lessons, challenges, and community learning platform.">
+    <meta name="keywords" content="Lua, Roblox, Programming, Learning, Coding Tutorial">
+    <meta name="author" content="LuaQuest Team">
+    
+    <!-- Open Graph Meta Tags for Social Media -->
+    <meta property="og:title" content="LuaQuest - Learn Lua for Roblox">
+    <meta property="og:description" content="Interactive platform to learn Lua programming for Roblox. Start coding today!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://luaquest.com">
+    <meta property="og:image" content="/Pfp2.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="LuaQuest - Learn Lua for Roblox">
+    <meta name="twitter:description" content="Interactive platform to learn Lua programming for Roblox. Start coding today!">
+    <meta name="twitter:image" content="/Pfp2.png">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/Pfp2.png">
+    <link rel="apple-touch-icon" href="/Pfp2.png">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://luaquest.com/">
+    
+    <!-- Additional SEO Meta Tags -->
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="7 days">
+    <meta name="rating" content="general">
+    
+    <!-- Schema.org JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "EducationalOrganization",
+        "name": "LuaQuest",
+        "description": "Interactive platform to learn Lua programming for Roblox games",
+        "url": "https://luaquest.com",
+        "logo": "https://luaquest.com/Pfp.png",
+        "image": "https://luaquest.com/Pfp.png",
+        "sameAs": [
+            "https://twitter.com/luaquest",
+            "https://github.com/luaquest"
+        ],
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "Customer Support",
+            "email": "support@luaquest.com"
+        }
+    }
+    </script>
+    
+    <!-- Schema.org Course Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CourseProvider",
+        "name": "LuaQuest",
+        "url": "https://luaquest.com",
+        "description": "Learn Lua programming interactively. Complete lessons, challenges, and become a Roblox developer.",
+        "hasCourse": [
+            {
+                "@type": "Course",
+                "name": "Introduction to Lua",
+                "description": "Master Lua fundamentals for Roblox game development",
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "LuaQuest"
+                }
+            },
+            {
+                "@type": "Course",
+                "name": "Roblox Development",
+                "description": "Advanced Roblox game development with Lua",
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "LuaQuest"
+                }
+            }
+        ]
+    }
+    </script>
+    
+    <!-- Schema.org Website Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "LuaQuest",
+        "url": "https://luaquest.com",
+        "description": "Learn Lua programming for Roblox. Interactive coding lessons and challenges.",
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://luaquest.com?q={search_term_string}"
+            },
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+    
+    <title>LuaQuest - Learn Lua for Roblox</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="/manifest.json">
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M8DND2P8"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    
+    <!-- LOGIN SCREEN -->
+    <div class="login-screen" id="loginScreen">
+        <div class="login-container">
+            <div class="logo">LuaQuest</div>
+            <h1 class="welcome-text">Welcome back!</h1>
+            
+            <form onsubmit="handleLogin(event)">
+                <div class="form-group">
+                    <label class="input-label">Your e-mail</label>
+                    <input type="email" class="login-input" placeholder="your@email.com" required>
+                </div>
+                
+                <div class="form-group">
+                    <label class="input-label">Password</label>
+                    <input type="password" class="login-input" placeholder="Your password" required>
+                </div>
+                
+                <button type="submit" class="login-button">Log in</button>
+            </form>
+            
+            <div class="divider">
+                <span>or</span>
+            </div>
+            
+            <button type="button" class="google-signin-btn" onclick="handleGoogleSignIn()">
+                <svg width="18" height="18" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg">
+                    <path fill="#4285F4" d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844c-.209 1.125-.843 2.078-1.796 2.717v2.258h2.908c1.702-1.567 2.684-3.875 2.684-6.615z"/>
+                    <path fill="#34A853" d="M9 18c2.43 0 4.467-.806 5.956-2.184l-2.908-2.258c-.806.54-1.837.86-3.048.86-2.344 0-4.328-1.584-5.036-3.711H.957v2.332C2.438 15.983 5.482 18 9 18z"/>
+                    <path fill="#FBBC05" d="M3.964 10.707c-.18-.54-.282-1.117-.282-1.707 0-.593.102-1.17.282-1.709V4.958H.957C.347 6.173 0 7.548 0 9c0 1.452.348 2.827.957 4.042l3.007-2.335z"/>
+                    <path fill="#EA4335" d="M9 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.463.891 11.426 0 9 0 5.482 0 2.438 2.017.957 4.958L3.964 7.29C4.672 5.163 6.656 3.58 9 3.58z"/>
+                </svg>
+                Continue with Google
+            </button>
+            
+            <div class="login-links">
+                <a href="#" class="login-link" onclick="showForgotPasswordScreen()">
+                    Forgot password?
+                </a>
+            </div>
+            
+            <div class="login-links">
+                <a href="#" class="login-link" onclick="showSignupScreen()">
+                    Don't have an account? Create an account
+                </a>
+            </div>
+        </div>
+
+        <!-- MASCOTTE - FACE WITH TRACKING EYES -->
+        <div class="mascotte-corner">
+            <div class="mascotte-face" id="mascotteFace" onclick="mascotteClick()">
+                <!-- VFX PARTICLES -->
+                <div class="mascotte-vfx"></div>
+                <div class="mascotte-vfx"></div>
+                <div class="mascotte-vfx"></div>
+                <div class="mascotte-vfx"></div>
+                <!-- EXTRA VFX FOR ANGRY STATE -->
+                <div class="mascotte-vfx"></div>
+                <div class="mascotte-vfx"></div>
+                <div class="mascotte-vfx"></div>
+                <div class="mascotte-vfx"></div>
+                
+                <!-- EYEBROWS -->
+                <div class="mascotte-eyebrow mascotte-eyebrow-left"></div>
+                <div class="mascotte-eyebrow mascotte-eyebrow-right"></div>
+                
+                <!-- EYES -->
+                <div class="mascotte-eye mascotte-eye-left" id="eyeLeft">
+                    <div class="mascotte-pupil"></div>
+                </div>
+                <div class="mascotte-eye mascotte-eye-right" id="eyeRight">
+                    <div class="mascotte-pupil"></div>
+                </div>
+                
+                <!-- SMILE (NORMAL STATE) -->
+                <div class="mascotte-smile" id="normalSmile"></div>
+                
+                <!-- GRIMACE (ANGRY STATE) -->
+                <div class="mascotte-grimace" id="angryGrimace"></div>
+                
+                <!-- MESSAGE BUBBLE -->
+                <div class="mascotte-bubble" id="mascotteBubble">
+                    <div class="mascotte-bubble-content" id="mascotteBubbleContent"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- SIGN UP SCREEN -->
+    <div class="login-screen" id="signupScreen" style="display: none;">
+        <div class="login-container">
+            <div class="logo">LuaQuest</div>
+            <h1 class="welcome-text">Create your account</h1>
+            <p class="signup-subtitle">Start your coding journey today!</p>
+            
+            <form onsubmit="handleSignup(event)">
+                <div class="form-group">
+                    <label class="input-label">Full Name</label>
+                    <input type="text" id="signupName" class="login-input" placeholder="John Doe" required minlength="2">
+                </div>
+
+                <div class="form-group">
+                    <label class="input-label">Your e-mail</label>
+                    <input type="email" id="signupEmail" class="login-input" placeholder="your@email.com" required>
+                </div>
+                
+                <div class="form-group">
+                    <label class="input-label">Password</label>
+                    <input type="password" id="signupPassword" class="login-input" placeholder="At least 8 characters" required minlength="8">
+                    <div class="password-strength" id="passwordStrength"></div>
+                </div>
+
+                <div class="form-group">
+                    <label class="input-label">Confirm Password</label>
+                    <input type="password" id="signupConfirmPassword" class="login-input" placeholder="Re-enter your password" required minlength="8">
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="agreeTerms" required>
+                        <span>I agree to the <a href="#" onclick="showMessage('Terms of Service')">Terms of Service</a> and <a href="#" onclick="showMessage('Privacy Policy')">Privacy Policy</a></span>
+                    </label>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="newsletterOptIn">
+                        <span>Send me tips, updates, and special offers</span>
+                    </label>
+                </div>
+                
+                <button type="submit" class="login-button">Create Account</button>
+            </form>
+            
+            <div class="divider">
+                <span>or</span>
+            </div>
+            
+            <button type="button" class="google-signin-btn" onclick="handleGoogleSignIn()">
+                <svg width="18" height="18" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg">
+                    <path fill="#4285F4" d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844c-.209 1.125-.843 2.078-1.796 2.717v2.258h2.908c1.702-1.567 2.684-3.875 2.684-6.615z"/>
+                    <path fill="#34A853" d="M9 18c2.43 0 4.467-.806 5.956-2.184l-2.908-2.258c-.806.54-1.837.86-3.048.86-2.344 0-4.328-1.584-5.036-3.711H.957v2.332C2.438 15.983 5.482 18 9 18z"/>
+                    <path fill="#FBBC05" d="M3.964 10.707c-.18-.54-.282-1.117-.282-1.707 0-.593.102-1.17.282-1.709V4.958H.957C.347 6.173 0 7.548 0 9c0 1.452.348 2.827.957 4.042l3.007-2.335z"/>
+                    <path fill="#EA4335" d="M9 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.463.891 11.426 0 9 0 5.482 0 2.438 2.017.957 4.958L3.964 7.29C4.672 5.163 6.656 3.58 9 3.58z"/>
+                </svg>
+                Continue with Google
+            </button>
+            
+            <div class="login-links">
+                <a href="#" class="login-link" onclick="showLoginScreen()">
+                    Already have an account? Log in
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- FORGOT PASSWORD SCREEN - Step 1: Enter Email -->
+    <div class="login-screen" id="forgotPasswordScreen" style="display: none;">
+        <div class="login-container">
+            <div class="logo">LuaQuest</div>
+            <h1 class="welcome-text">Reset your password</h1>
+            <p class="signup-subtitle">Enter your email to receive a verification code</p>
+            
+            <form onsubmit="sendResetCode(event)">
+                <div class="form-group">
+                    <label class="input-label">Your e-mail</label>
+                    <input type="email" id="resetEmail" class="login-input" placeholder="your@email.com" required>
+                </div>
+                
+                <button type="submit" class="login-button">Send Code</button>
+            </form>
+            
+            <div class="login-links">
+                <a href="#" class="login-link" onclick="showLoginScreen()">
+                    Back to login
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- VERIFY CODE SCREEN - Step 2: Enter 6-digit code -->
+    <div class="login-screen" id="verifyCodeScreen" style="display: none;">
+        <div class="login-container">
+            <div class="logo">LuaQuest</div>
+            <h1 class="welcome-text">Enter verification code</h1>
+            <p class="signup-subtitle" id="codeSentTo">We sent a 6-digit code to your email</p>
+            <p class="signup-subtitle" style="color: #999; font-size: 14px; margin-top: -10px;">Check your spam folder if you don't see it</p>
+            
+            <form onsubmit="verifyResetCode(event)">
+                <div class="form-group">
+                    <label class="input-label">6-digit code</label>
+                    <input type="text" id="verificationCode" class="login-input" placeholder="000000" required maxlength="6" pattern="[0-9]{6}">
+                </div>
+                
+                <button type="submit" class="login-button">Verify Code</button>
+            </form>
+            
+            <div class="login-links">
+                <a href="#" class="login-link" onclick="sendResetCode(event, true)">
+                    Resend code
+                </a>
+                <a href="#" class="login-link" onclick="showLoginScreen()">
+                    Back to login
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- NEW PASSWORD SCREEN - Step 3: Set new password -->
+    <div class="login-screen" id="newPasswordScreen" style="display: none;">
+        <div class="login-container">
+            <div class="logo">LuaQuest</div>
+            <h1 class="welcome-text">Set new password</h1>
+            <p class="signup-subtitle">Choose a strong password for your account</p>
+            
+            <form onsubmit="resetPassword(event)">
+                <div class="form-group">
+                    <label class="input-label">New Password</label>
+                    <input type="password" id="newPassword" class="login-input" placeholder="At least 8 characters" required minlength="8">
+                </div>
+                
+                <div class="form-group">
+                    <label class="input-label">Confirm New Password</label>
+                    <input type="password" id="confirmNewPassword" class="login-input" placeholder="Re-enter your password" required minlength="8">
+                </div>
+                
+                <button type="submit" class="login-button">Reset Password</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- SET PASSWORD AFTER GOOGLE SIGNUP - Optional password setup -->
+    <div class="login-screen" id="setPasswordAfterGoogleScreen" style="display: none;">
+        <div class="login-container">
+            <div class="logo">LuaQuest</div>
+            <h1 class="welcome-text">Set a password</h1>
+            <p class="signup-subtitle">Create a password to also login with email instead of Google</p>
+            
+            <form onsubmit="setPasswordAfterGoogle(event)">
+                <div class="form-group">
+                    <label class="input-label">Create Password</label>
+                    <input type="password" id="googleAccountPassword" class="login-input" placeholder="At least 8 characters" minlength="8">
+                </div>
+                
+                <div class="form-group">
+                    <label class="input-label">Confirm Password</label>
+                    <input type="password" id="googleAccountConfirmPassword" class="login-input" placeholder="Re-enter your password" minlength="8">
+                </div>
+                
+                <button type="submit" class="login-button">Set Password</button>
+            </form>
+            
+            <div class="login-links">
+                <a href="#" class="login-link" onclick="skipPasswordSetup()">
+                    Skip for now
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN APPLICATION -->
+    <div class="main-app" id="mainApp">
+        <header class="header">
+            <div class="header-content">
+                <div class="header-left">
+                    <div class="logo-small" onclick="goToHome()">LuaQuest</div>
+                    <nav class="main-nav">
+                        <a href="#" class="nav-link active" onclick="navigateTo('home', event)">Home</a>
+                        <a href="#" class="nav-link" onclick="navigateTo('playground', event)">Playground</a>
+                        <a href="#" class="nav-link" onclick="navigateTo('about', event)">About Us</a>
+                    </nav>
+                </div>
+                
+                <div class="header-right">
+                    <a href="https://discord.gg/USht4HBnkT" target="_blank" class="discord-btn" title="Join our Discord">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515a.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0a12.64 12.64 0 0 0-.617-1.25a.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057a19.9 19.9 0 0 0 5.993 3.03a.078.078 0 0 0 .084-.028a14.09 14.09 0 0 0 1.226-1.994a.076.076 0 0 0-.041-.106a13.107 13.107 0 0 1-1.872-.892a.077.077 0 0 1-.008-.128a10.2 10.2 0 0 0 .372-.292a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127a12.299 12.299 0 0 1-1.873.892a.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028a19.839 19.839 0 0 0 6.002-3.03a.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419c0-1.333.956-2.419 2.157-2.419c1.21 0 2.176 1.096 2.157 2.42c0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419c0-1.333.955-2.419 2.157-2.419c1.21 0 2.176 1.096 2.157 2.42c0 1.333-.946 2.418-2.157 2.418z"/>
+                        </svg>
+                    </a>
+                    
+                    <button class="upgrade-btn" id="headerUpgradeBtn" onclick="openPricingPage()">Premium Member</button>
+
+                    <div class="profile-menu">
+                        <div class="profile-pic" onclick="toggleProfileMenu()"></div>
+                        <div class="profile-dropdown" id="profileDropdown">
+                            <a href="#" class="dropdown-item" id="adminMenuItem" onclick="openAdminPage()" style="display:none;">
+                                Admin
+                            </a>
+                            <a href="#" class="dropdown-item" onclick="openSettings()">
+                                Settings
+                            </a>
+                            <a href="#" class="dropdown-item" onclick="openFAQ()">
+                                FAQ
+                            </a>
+                            <div class="dropdown-divider"></div>
+                            <a href="#" class="dropdown-item" onclick="logout()">
+                                Logout
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- HOME PAGE - LANDING PAGE -->
+        <div class="page-container" id="homePageContent">
+            <div class="home-hero">
+                <div class="hero-bg-glow" id="heroGlow"></div>
+                <div class="hero-content">
+                    <h1 class="hero-title">Master Lua & <br><span class="text-gradient">Roblox Scripting</span></h1>
+                    <p class="hero-subtitle">From absolute beginner to professional game developer. Build real games, earn Robux, and launch your career.</p>
+                    <div class="hero-cta-group">
+                        <button class="hero-cta-btn" onclick="navigateTo('playground', null)">Start Learning</button>
+                        <button class="hero-secondary-btn" onclick="navigateTo('about', null)">About Us</button>
+                    </div>
+                </div>
+                
+                <div class="hero-illustration" id="heroIllustration">
+                    <!-- CODE EDITOR PREVIEW -->
+                    <div class="code-window" id="codeWindow">
+                        <div class="code-header">
+                            <div class="window-controls">
+                                <span class="control red"></span>
+                                <span class="control yellow"></span>
+                                <span class="control green"></span>
+                            </div>
+                            <div class="window-title">game_script.lua</div>
+                        </div>
+                        <div class="code-content">
+                            <div class="code-line"><span class="kwd">local</span> <span class="var">player</span> = <span class="obj">game</span>.<span class="prop">Players</span>.<span class="prop">LocalPlayer</span></div>
+                            <div class="code-line"><span class="kwd">local</span> <span class="var">points</span> = <span class="num">0</span></div>
+                            <div class="code-line"></div>
+                            <div class="code-line"><span class="cmt">-- Create a new part</span></div>
+                            <div class="code-line"><span class="kwd">local</span> <span class="func">function</span> <span class="func-name">createPart</span>()</div>
+                            <div class="code-line indent-1"><span class="kwd">local</span> <span class="var">part</span> = <span class="obj">Instance</span>.<span class="func">new</span>(<span class="str">"Part"</span>)</div>
+                            <div class="code-line indent-1"><span class="var">part</span>.<span class="prop">Size</span> = <span class="obj">Vector3</span>.<span class="func">new</span>(<span class="num">4</span>, <span class="num">1</span>, <span class="num">4</span>)</div>
+                            <div class="code-line indent-1"><span class="var">part</span>.<span class="prop">Color</span> = <span class="obj">Color3</span>.<span class="func">fromRGB</span>(<span class="num">138</span>, <span class="num">43</span>, <span class="num">226</span>)</div>
+                            <div class="code-line indent-1"><span class="var">part</span>.<span class="prop">Anchored</span> = <span class="kwd">true</span></div>
+                            <div class="code-line indent-1"><span class="var">part</span>.<span class="prop">Parent</span> = <span class="obj">workspace</span></div>
+                            <div class="code-line indent-1"><span class="func">print</span>(<span class="str">"Part created!"</span>)</div>
+                            <div class="code-line"><span class="kwd">end</span></div>
+                            <div class="code-line"></div>
+                            <div class="code-line"><span class="func">createPart</span>()</div>
+                        </div>
+                        <div class="code-glow"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features and CTA sections removed for single screen layout -->
+        </div>
+
+        <!-- HOME PAGE - CHAPITRES (PLAYGROUND) -->
+        <div class="main-container" id="homePage" style="display: none;">
+            <div class="page-header" id="playgroundMainTitle">
+                <h1 class="career-title">Playground</h1>
+            </div>
+            
+            <!-- Playground Mode Selection -->
+            <div class="playground-tabs" id="playgroundModeSelection">
+                <button class="playground-tab" onclick="openLuaCampaign()">
+                    <span class="tab-icon">🚀</span>
+                    <span class="tab-title">Lua Campaign</span>
+                    <span class="tab-desc">Learn everything about Lua script</span>
+                </button>
+                <button class="playground-tab locked" onclick="openMultiplayerComingSoon()">
+                    <span class="tab-icon">🔒</span>
+                    <span class="tab-title">Multiplayer Mode</span>
+                    <span class="tab-desc">Play against each other</span>
+                </button>
+            </div>
+            
+            <!-- Lua Campaign Content (Hidden by default) -->
+            <div id="lua-campaign-content" class="playground-mode-content" style="display: none;">
+                <button class="back-button" onclick="backToPlaygroundSelection()">
+                    &lt;
+                </button>
+                <div class="page-header">
+                    <h2 class="career-title">Roblox Scripting Tutorials</h2>
+                </div>
+                <div class="chapters-grid" id="chaptersGrid"></div>
+            </div>
+        </div>
+
+        <!-- ABOUT US PAGE -->
+        <div class="page-container" id="aboutPageContent" style="display: none;">
+            <div class="about-hero">
+                <h1 class="about-title">About LuaQuest</h1>
+                <p class="about-subtitle">Empowering the next generation of Roblox developers</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-section">
+                    <h2>Our Mission</h2>
+                    <p>LuaQuest is dedicated to making Roblox game development accessible to everyone. We believe that coding should be fun, interactive, and achievable for learners of all levels.</p>
+                </div>
+
+                <div class="about-section">
+                    <h2>What We Offer</h2>
+                    <div class="about-grid">
+                        <div class="about-card">
+                            <h3>📚 Comprehensive Curriculum</h3>
+                            <p>From Lua fundamentals to advanced Roblox scripting, our courses cover everything you need to become a skilled developer.</p>
+                        </div>
+                        <div class="about-card">
+                            <h3>🎮 Hands-On Learning</h3>
+                            <p>Learn by doing. Every lesson includes practical exercises and real-world projects that you can build immediately.</p>
+                        </div>
+                        <div class="about-card">
+                            <h3>🌟 Quality Content</h3>
+                            <p>Created by experienced Roblox developers, our content is constantly updated with the latest best practices.</p>
+                        </div>
+                        <div class="about-card">
+                            <h3>💪 Progressive Difficulty</h3>
+                            <p>Start simple, progress gradually. Our lessons are designed to build on each other seamlessly.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-section">
+                    <h2>For Creators</h2>
+                    <p>Whether you're building your first game or creating advanced systems, LuaQuest provides the knowledge and tools you need to succeed. Our premium membership unlocks advanced tutorials, project templates, and exclusive resources.</p>
+                </div>
+
+                <div class="about-cta">
+                    <h2>Join Thousands of Developers</h2>
+                    <p>Start learning Roblox scripting today and turn your game ideas into reality.</p>
+                    <button class="about-btn" onclick="navigateTo('playground', null)">Explore Courses</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- CHAPTER DETAIL PAGE -->
+        <div class="chapter-detail-page" id="chapterDetailPage">
+            <div class="chapter-header-bar">
+                <button class="back-button chapter-back-btn" onclick="backFromChapter()">
+                    &lt;
+                </button>
+                <h2 class="chapter-detail-title" id="chapterDetailTitle"></h2>
+                <div class="chapter-progress-header" id="chapterProgressHeader">0/0</div>
+            </div>
+            
+            <div class="chapter-detail-content">
+                <div class="section-info">
+                    <h3 class="section-label">SECTION</h3>
+                    <h2 class="section-title" id="sectionTitle"></h2>
+                    <p class="section-desc" id="sectionDesc"></p>
+                    <div class="section-progress" id="sectionProgress"></div>
+                    
+                    <div class="section-project" id="sectionProject">
+                        <h3 class="project-label">SECTION PROJECT</h3>
+                        <div class="project-card" id="projectCard"></div>
+                    </div>
+                </div>
+                
+                <div class="lessons-list">
+                    <h3 class="lessons-label">LESSONS</h3>
+                    <div id="lessonsList"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- LESSON SCREEN -->
+        <div class="lesson-screen" id="lessonScreen">
+            <div class="lesson-header">
+                <button class="back-button lesson-back-btn" onclick="closeLesson()">
+                    &lt;
+                </button>
+                <button class="close-btn" onclick="closeLesson()"></button>
+                <div class="progress-bar-container">
+                    <button class="nav-arrow" id="prevArrow" onclick="previousStep()" disabled>←</button>
+                    <div class="progress-bars" id="progressBars"></div>
+                    <button class="nav-arrow" id="nextArrow" onclick="nextStep()" disabled>→</button>
+                </div>
+            </div>
+            
+            <div class="lesson-content" id="lessonContent"></div>
+            
+            <div class="lesson-footer">
+                <button class="continue-btn" id="continueBtn" onclick="handleContinue()">
+                    Continue <span class="shortcut">Ctrl+</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- SETTINGS PAGE -->
+        <div class="settings-page page-container" id="settingsPage" style="display:none;">
+            <button class="back-btn" onclick="closeOverlayPages()"></button>
+            <h1 class="page-title"> Settings</h1>
+            
+            <div class="settings-section" id="profileSection">
+                <h2 class="section-title-settings">My Profile</h2>
+                
+                <div class="profile-bubble">
+                    <div class="profile-bubble-header">
+                        <div class="profile-bubble-pic" id="profileBubblePic"></div>
+                        <button class="edit-profile-pic-btn" onclick="openProfilePictureModal()"> Edit</button>
+                    </div>
+                    
+                    <div class="profile-bubble-info">
+                        <div class="profile-info-row">
+                            <span class="profile-info-label">Email</span>
+                            <span class="profile-info-value" id="profileEmailDisplay">Loading...</span>
+                        </div>
+                        
+                        <div class="profile-info-row">
+                            <span class="profile-info-label">Overall Progress</span>
+                            <div class="profile-progress-bar">
+                                <div class="profile-progress-fill" id="profileProgressFill" style="width: 0%;"></div>
+                            </div>
+                            <span class="profile-progress-text" id="profileProgressText">0%</span>
+                        </div>
+
+                        <div class="profile-info-divider"></div>
+
+                        <div class="profile-info-row">
+                            <span class="profile-info-label">Subscription</span>
+                            <span class="subscription-status" id="subscriptionStatus">Inactive</span>
+                        </div>
+
+                        <div class="profile-info-row">
+                            <span class="profile-info-label">Plan</span>
+                            <span class="profile-info-value" id="subscriptionPlanName">Basic</span>
+                        </div>
+
+                        <div class="profile-info-row">
+                            <span class="profile-info-label" id="renewalLabel">Next Renewal</span>
+                            <span class="profile-info-value" id="renewalDate">No active subscription</span>
+                        </div>
+
+                        <div class="profile-info-row" id="cancelSubBtnRow" style="gap: 0; display: flex; width: 100%;">
+                            <button class="cancel-subscription-btn" id="cancelSubBtn" >
+                                Cancel Subscription
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- PROFILE PICTURE MODAL -->
+            <div class="modal-overlay" id="profilePictureModal" onclick="closeProfilePictureModal()" style="display: none;">
+                <div class="modal-content" onclick="event.stopPropagation()">
+                    <button class="modal-close" onclick="closeProfilePictureModal()"></button>
+                    <h2 class="modal-title">Edit Profile Picture</h2>
+                    
+                    <div class="profile-pic-options-buttons">
+                        <button class="option-btn choose-btn" onclick="showEmojiGallery()">
+                            <span class="option-icon"></span>
+                            <span class="option-text">Choose</span>
+                        </button>
+                        <button class="option-btn import-btn" onclick="triggerImageUpload()">
+                            <span class="option-icon"></span>
+                            <span class="option-text">Import</span>
+                        </button>
+                    </div>
+                    
+                    <!-- EMOJI GALLERY -->
+                    <div class="emoji-gallery" id="emojiGallery" style="display: none;">
+                        <div class="emoji-grid" id="emojiGrid"></div>
+                    </div>
+                    
+                    <!-- IMAGE EDITOR -->
+                    <div class="image-editor" id="imageEditor" style="display: none;">
+                        <div class="editor-canvas">
+                            <img id="editorImage" src="" alt="" style="display: none;">
+                            <canvas id="editorCanvas"></canvas>
+                            <div class="editor-preview-circle"></div>
+                        </div>
+                        <div class="editor-controls">
+                            <label class="slider-label">Zoom</label>
+                            <input type="range" id="zoomSlider" min="1" max="3" step="0.1" value="1" class="editor-slider" oninput="updateImagePreview()">
+                            
+                            <p class="pan-hint" style="margin-top: 15px; font-size: 12px; color: #999; text-align: center;">Drag the image when zoomed in</p>
+                        </div>
+                        <div class="editor-actions">
+                            <button class="cancel-btn" onclick="cancelImageEditor()">Cancel</button>
+                            <button class="apply-btn" onclick="applyImageCrop()">Apply</button>
+                        </div>
+                    </div>
+                    
+                    <input type="file" id="imageInput" accept="image/*" style="display: none;" onchange="handleImageUpload(event)">
+                </div>
+            </div>
+            
+            <!-- CANCEL SUBSCRIPTION MODAL -->
+            <div class="modal-overlay" id="cancelSubscriptionModal" onclick="closeCancelSubscriptionModal(event)" style="display: none;">
+                <div class="modal-content-subscription" onclick="event.stopPropagation()">
+                    <button class="modal-close" onclick="closeCancelSubscriptionModal(event); return false;"></button>
+                    
+                    <div class="cancel-sub-container">
+                        <!-- LEFT: Sad Mascotte (Same structure as login mascotte) -->
+                        <div class="cancel-sub-mascotte">
+                            <div class="sad-mascotte-face" id="sadMascotteFace">
+                                <!-- VFX PARTICLES (8 particles exactly like login) -->
+                                <div class="mascotte-vfx"></div>
+                                <div class="mascotte-vfx"></div>
+                                <div class="mascotte-vfx"></div>
+                                <div class="mascotte-vfx"></div>
+                                <div class="mascotte-vfx"></div>
+                                <div class="mascotte-vfx"></div>
+                                <div class="mascotte-vfx"></div>
+                                <div class="mascotte-vfx"></div>
+                                
+                                <!-- EYEBROWS -->
+                                <div class="mascotte-eyebrow mascotte-eyebrow-left"></div>
+                                <div class="mascotte-eyebrow mascotte-eyebrow-right"></div>
+                                
+                                <!-- EYES -->
+                                <div class="mascotte-eye mascotte-eye-left">
+                                    <div class="mascotte-pupil"></div>
+                                </div>
+                                <div class="mascotte-eye mascotte-eye-right">
+                                    <div class="mascotte-pupil"></div>
+                                </div>
+                                
+                                <!-- SMILE (NORMAL) -->
+                                <div class="mascotte-smile"></div>
+                                
+                                <!-- SAD MOUTH (GRIMACE - UPSIDE DOWN) -->
+                                <div class="mascotte-sad-mouth"></div>
+                                
+                                <!-- MESSAGE BUBBLE -->
+                                <div class="mascotte-bubble sad-bubble">
+                                    <div class="mascotte-bubble-content">We'll miss you! </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- RIGHT: Modules Info & Actions -->
+                        <div class="cancel-sub-info">
+                            <h3 class="cancel-sub-title">Wait, before you go...</h3>
+                            
+                            <div class="modules-counter">
+                                <div class="modules-number" id="modulesLeft">0</div>
+                                <div class="modules-text" id="modulesText">You still have 0 modules left before mastering Lua</div>
+                            </div>
+                            
+                            <p class="cancel-sub-message">You're so close to completing your Lua journey! Continue learning and unlock all the secrets of Roblox scripting.</p>
+                            
+                            <div class="cancel-sub-actions">
+                                <button class="keep-sub-btn" onclick="closeCancelSubscriptionModal(event); return false;">Keep Learning </button>
+                                <button class="cancel-sub-link" onclick="cancelSubscription()">
+                                    Continue to cancel
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="settings-section" style="margin-top: 30px;">
+                <h2 class="section-title-settings" style="color: #ff4444;">Delete Account</h2>
+                
+                <div class="subscription-info">
+                    <div class="subscription-card" style="border-color: #ff4444;">
+                        <p style="color: #999; margin-bottom: 20px;">Permanently delete your account and all associated data. This action cannot be undone.</p>
+                        <button class="cancel-subscription-btn" onclick="deleteAccount()" style="background: #ff4444; border: none;">
+                             Delete Account Permanently
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PRICING PAGE -->
+        <div class="page-container" id="pricingPage" style="display:none;">
+            <button class="back-btn" onclick="closeOverlayPages()"></button>
+            <div class="pricing-header">
+                <h1 class="page-title">Kickstart your coding career</h1>
+                <p class="pricing-subtitle">Learn in-demand coding skills and create a portfolio of projects that attracts employers and clients</p>
+            </div>
+
+            <div class="pricing-toggle">
+                <button class="pricing-toggle-btn active" id="monthlyBtn" onclick="switchPricingPlan('monthly')">Monthly</button>
+                <button class="pricing-toggle-btn" id="yearlyBtn" onclick="switchPricingPlan('yearly')">Yearly</button>
+                <div class="pricing-save-badge" style="display:none;">Save 38% with yearly billing</div>
+            </div>
+
+            <div class="pricing-cards-container">
+                <!-- Basic Plan -->
+                <div class="pricing-card">
+                    <h3 class="pricing-plan-name">Basic</h3>
+                    <p class="pricing-plan-desc">Learn to code on your mobile phone. Anytime, anywhere.</p>
+                    <div class="pricing-amount">Free</div>
+                    <p class="pricing-period">forever</p>
+                    <button class="pricing-btn pricing-btn-basic" disabled>Continue with Basic</button>
+                    <ul class="pricing-features">
+                        <li>✓ Learn for free on mobile</li>
+                    </ul>
+                </div>
+
+                <!-- Max Plan -->
+                <div class="pricing-card pricing-card-featured">
+                    <h3 class="pricing-plan-name">max</h3>
+                    <p class="pricing-plan-desc">Get access to everything you need to develop the skills and land a job in tech</p>
+                    <div class="pricing-amount" id="pricingAmount">7.99</div>
+                    <p class="pricing-period" id="pricingPeriod">/month</p>
+                    <button class="pricing-btn pricing-btn-premium" onclick="startPremiumCheckout()">Upgrade now</button>
+                    <ul class="pricing-features">
+                        <li>✓ All career paths and portfolio projects</li>
+                        <li>✓ Unlimited access to lessons</li>
+                        <li>✓ New content every month</li>
+                        <li>✓ Certificate of completion</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pricing-info">
+                <p><em>Payment processed securely through Stripe.</em></p>
+            </div>
+        </div>
+
+        <!-- FAQ PAGE -->
+        <div class="page-container" id="faqPage" style="display:none;">
+            <button class="back-btn" onclick="closeOverlayPages()"></button>
+            <div class="faq-header">
+                <h1 class="page-title"> Questions & Answers</h1>
+                <p class="faq-subtitle">Everything you need to know about LuaQuest</p>
+            </div>
+            
+            <div class="faq-categories">
+                <button class="faq-category-btn active" onclick="filterFAQ('all')">All</button>
+                <button class="faq-category-btn" onclick="filterFAQ('getting-started')">Getting Started</button>
+                <button class="faq-category-btn" onclick="filterFAQ('subscription')">Subscription</button>
+                <button class="faq-category-btn" onclick="filterFAQ('technical')">Technical</button>
+            </div>
+            
+            <div class="faq-content">
+                <!-- Getting Started -->
+                <div class="faq-item" data-category="getting-started" onclick="toggleFAQ(this)">
+                    <div class="faq-question-header">
+                        <div class="faq-q-wrapper">
+                            <span class="faq-category-tag">Getting Started</span>
+                            <h3 class="faq-question">What is LuaQuest and what will I learn?</h3>
+                        </div>
+                        <span class="faq-arrow">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>LuaQuest is an interactive platform that teaches Lua programming specifically for Roblox game development. You'll learn:</p>
+                        <ul>
+                            <li><strong>Lua Basics:</strong> Variables, data types, functions, and control structures</li>
+                            <li><strong>Roblox Scripting:</strong> Working with the Roblox API, game objects, and events</li>
+                            <li><strong>Game Development:</strong> Creating interactive gameplay, UI systems, and monetization</li>
+                            <li><strong>Best Practices:</strong> Code organization, debugging, and performance optimization</li>
+                        </ul>
+                        <p>Our curriculum is structured from complete beginner to advanced developer level.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="getting-started" onclick="toggleFAQ(this)">
+                    <div class="faq-question-header">
+                        <div class="faq-q-wrapper">
+                            <span class="faq-category-tag">Getting Started</span>
+                            <h3 class="faq-question">Do I need any programming experience?</h3>
+                        </div>
+                        <span class="faq-arrow">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>No programming experience required!</strong> LuaQuest is designed for complete beginners.</p>
+                        <p>We start with fundamental concepts like what a variable is, how to write your first line of code, and gradually build up to more complex topics. Each lesson includes:</p>
+                        <ul>
+                            <li>Step-by-step explanations with visual examples</li>
+                            <li>Interactive coding exercises you can practice immediately</li>
+                            <li>Real Roblox game examples to see concepts in action</li>
+                            <li>Quizzes to reinforce your understanding</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="getting-started" onclick="toggleFAQ(this)">
+                    <div class="faq-question-header">
+                        <div class="faq-q-wrapper">
+                            <span class="faq-category-tag">Getting Started</span>
+                            <h3 class="faq-question">How long does it take to learn?</h3>
+                        </div>
+                        <span class="faq-arrow">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>The timeline depends on your pace and dedication:</p>
+                        <ul>
+                            <li><strong>Basic Proficiency (Chapters 1-4):</strong> 2-4 weeks at 1 hour/day</li>
+                            <li><strong>Intermediate Skills (Chapters 5-8):</strong> Additional 4-6 weeks</li>
+                            <li><strong>Advanced Topics:</strong> 2-3 months of continuous learning</li>
+                        </ul>
+                        <p>Most students can create their first working Roblox game within the first month of study.</p>
+                    </div>
+                </div>
+
+                <!-- Subscription -->
+                <div class="faq-item" data-category="subscription" onclick="toggleFAQ(this)">
+                    <div class="faq-question-header">
+                        <div class="faq-q-wrapper">
+                            <span class="faq-category-tag subscription">Subscription</span>
+                            <h3 class="faq-question">What's the difference between Free and Premium?</h3>
+                        </div>
+                        <span class="faq-arrow">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>Free Plan:</strong></p>
+                        <ul>
+                            <li>Access to Chapters 1-2 (Introduction & Basic Concepts)</li>
+                            <li>Limited interactive exercises</li>
+                            <li>Community Discord access</li>
+                        </ul>
+                        <p><strong>Premium Plan:</strong></p>
+                        <ul>
+                            <li> All chapters and lessons unlocked</li>
+                            <li> Unlimited interactive code playgrounds</li>
+                            <li> Advanced Roblox scripting tutorials</li>
+                            <li> Exclusive project templates</li>
+                            <li> Priority support on Discord</li>
+                            <li> Downloadable code examples</li>
+                            <li> Certificate of completion</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="subscription" onclick="toggleFAQ(this)">
+                    <div class="faq-question-header">
+                        <div class="faq-q-wrapper">
+                            <span class="faq-category-tag subscription">Subscription</span>
+                            <h3 class="faq-question">How much does Premium cost?</h3>
+                        </div>
+                        <span class="faq-arrow">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>Monthly:</strong> $7.99/month</p>
+                        <p><strong>Yearly:</strong> $59.88/year (save 38% - equivalent to $4.99/month)</p>
+                        <p>Both plans include:</p>
+                        <ul>
+                            <li>Full access to all content and features</li>
+                            <li>All future updates and new chapters at no extra cost</li>
+                            <li>Cancel anytime with no cancellation fees</li>
+                        </ul>
+                        <p><em>Payment processed securely through Stripe.</em></p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="subscription" onclick="toggleFAQ(this)">
+                    <div class="faq-question-header">
+                        <div class="faq-q-wrapper">
+                            <span class="faq-category-tag subscription">Subscription</span>
+                            <h3 class="faq-question">Can I cancel my subscription anytime?</h3>
+                        </div>
+                        <span class="faq-arrow">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>Yes, absolutely!</strong> You can cancel your Premium subscription at any time with no penalties.</p>
+                        <p><strong>How to cancel:</strong></p>
+                        <ol>
+                            <li>Go to Settings (click your profile icon)</li>
+                            <li>Click "Cancel Subscription"</li>
+                            <li>You'll be redirected to Stripe's secure portal to manage your subscription</li>
+                        </ol>
+                        <p><strong>What happens after cancellation:</strong></p>
+                        <ul>
+                            <li>You keep Premium access until the end of your current billing period</li>
+                            <li>No further charges will be made</li>
+                            <li>Your progress is saved - you can resubscribe anytime</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Technical -->
+                <div class="faq-item" data-category="technical" onclick="toggleFAQ(this)">
+                    <div class="faq-question-header">
+                        <div class="faq-q-wrapper">
+                            <span class="faq-category-tag technical">Technical</span>
+                            <h3 class="faq-question">What devices can I use LuaQuest on?</h3>
+                        </div>
+                        <span class="faq-arrow">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>LuaQuest works on any device with a modern web browser:</p>
+                        <ul>
+                            <li><strong>Desktop:</strong> Windows, Mac, Linux (Chrome, Firefox, Safari, Edge)</li>
+                            <li><strong>Mobile:</strong> iOS (Safari), Android (Chrome)</li>
+                            <li><strong>Tablet:</strong> iPad, Android tablets</li>
+                        </ul>
+                        <p><strong>Recommended:</strong> Desktop or laptop for the best coding experience, especially when working with Roblox Studio.</p>
+                        <p><strong>Requirements:</strong></p>
+                        <ul>
+                            <li>Internet connection</li>
+                            <li>Modern browser (updated in last 2 years)</li>
+                            <li>JavaScript enabled</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="technical" onclick="toggleFAQ(this)">
+                    <div class="faq-question-header">
+                        <div class="faq-q-wrapper">
+                            <span class="faq-category-tag technical">Technical</span>
+                            <h3 class="faq-question">Is my progress saved automatically?</h3>
+                        </div>
+                        <span class="faq-arrow">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>Yes!</strong> Your progress is automatically saved to the cloud every 30 seconds.</p>
+                        <p><strong>What's saved:</strong></p>
+                        <ul>
+                            <li>Completed lessons and chapters</li>
+                            <li>Quiz scores and achievements</li>
+                            <li>Code playground work</li>
+                            <li>Your current position in the curriculum</li>
+                        </ul>
+                        <p><strong>Cross-device sync:</strong> Log in from any device to pick up exactly where you left off.</p>
+                        <p><em>Your data is securely stored in Firebase with encryption.</em></p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="technical" onclick="toggleFAQ(this)">
+                    <div class="faq-question-header">
+                        <div class="faq-q-wrapper">
+                            <span class="faq-category-tag technical">Technical</span>
+                            <h3 class="faq-question">Do I need Roblox Studio installed?</h3>
+                        </div>
+                        <span class="faq-arrow">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>Not for learning the basics!</strong> You can complete all LuaQuest lessons directly in your browser.</p>
+                        <p><strong>However:</strong> To test and publish real Roblox games, you'll eventually need Roblox Studio (it's free!).</p>
+                        <p><strong>Our recommendation:</strong></p>
+                        <ul>
+                            <li>Learn the fundamentals on LuaQuest first (Chapters 1-4)</li>
+                            <li>Download Roblox Studio when you start Chapter 5+</li>
+                            <li>Apply what you learned to build actual games</li>
+                        </ul>
+                        <p><a href="https://create.roblox.com/landing" target="_blank" style="color: #8A2BE2;">Download Roblox Studio </a></p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="technical" onclick="toggleFAQ(this)">
+                    <div class="faq-question-header">
+                        <div class="faq-q-wrapper">
+                            <span class="faq-category-tag technical">Technical</span>
+                            <h3 class="faq-question">How do I get help if I'm stuck?</h3>
+                        </div>
+                        <span class="faq-arrow">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>Multiple support channels available:</strong></p>
+                        <p><strong>1. Discord Community (Fastest)</strong></p>
+                        <ul>
+                            <li>Join our active Discord server</li>
+                            <li>Ask questions in #help channel</li>
+                            <li>Get answers from instructors and fellow students</li>
+                            <li>Premium members get priority responses</li>
+                            <li><a href="https://discord.gg/USht4HBnkT" target="_blank"> Join Discord Server </a></li>
+                        </ul>
+                        <p><strong>2. In-Lesson Hints</strong></p>
+                        <ul>
+                            <li>Each exercise has built-in hints</li>
+                            <li>Step-by-step solution walkthroughs available</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="technical" onclick="toggleFAQ(this)">
+                    <div class="faq-question-header">
+                        <div class="faq-q-wrapper">
+                            <span class="faq-category-tag technical">Technical</span>
+                            <h3 class="faq-question">How to contact us?</h3>
+                        </div>
+                        <span class="faq-arrow">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>Join our Discord community!</strong></p>
+                        <p>The best way to get in touch with us and get help is through our Discord server. Our team and community are active and ready to assist you.</p>
+                        <ul>
+                            <li> Fast response times</li>
+                            <li> Direct access to instructors and support team</li>
+                            <li> Connect with other learners</li>
+                            <li> Get real-time help and answers</li>
+                        </ul>
+                        <p><a href="https://discord.gg/USht4HBnkT" target="_blank" style="color: #8A2BE2; font-weight: bold;"> Join our Discord Server </a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PREMIUM STATUS POPUP -->
+        <div class="premium-popup-overlay" id="premiumPopup" style="display:none;" onclick="closePremiumPopup()">
+            <div class="premium-popup" onclick="event.stopPropagation()">
+                <button class="popup-close-btn" onclick="closePremiumPopup()">&times;</button>
+                <div class="premium-popup-icon">💎</div>
+                <h2 class="premium-popup-title">Premium Member</h2>
+                <p class="premium-popup-subtitle">You have full access to all content!</p>
+                <div class="premium-popup-info">
+                    <p class="premium-renewal-text">Next renewal:</p>
+                    <p class="premium-renewal-date" id="popupRenewalDate">Loading...</p>
+                </div>
+                <button class="premium-manage-btn" onclick="openSettings(); closePremiumPopup();">Manage Subscription</button>
+            </div>
+        </div>
+
+        <!-- ADMIN PAGE -->
+        <div class="admin-page page-container" id="adminPage" style="display:none;">
+            <h1 class="page-title"> Admin Dashboard</h1>
+            <p class="admin-subtitle">Real-time statistics for LuaQuest</p>
+            
+            <!-- Time Period Filter -->
+            <div class="time-filter">
+                <button class="time-btn active" onclick="changeTimePeriod('today')">Today</button>
+                <button class="time-btn" onclick="changeTimePeriod('week')">Week</button>
+                <button class="time-btn" onclick="changeTimePeriod('month')">Month</button>
+                <button class="time-btn" onclick="changeTimePeriod('year')">Year</button>
+                <button class="time-btn" onclick="changeTimePeriod('all')">All Time</button>
+            </div>
+            
+            <!-- Statistics Cards -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon"></div>
+                    <div class="stat-content">
+                        <h3 class="stat-value" id="totalVisits">0</h3>
+                        <p class="stat-label">Total Visits</p>
+                        <p class="stat-change" id="visitsChange">+0 from previous period</p>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon"></div>
+                    <div class="stat-content">
+                        <h3 class="stat-value" id="activeUsers">0</h3>
+                        <p class="stat-label">Active Users</p>
+                        <p class="stat-change" id="usersChange">+0 from previous period</p>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon"></div>
+                    <div class="stat-content">
+                        <h3 class="stat-value" id="activeSubscriptions">0</h3>
+                        <p class="stat-label">Active Subscriptions</p>
+                        <p class="stat-change" id="subsChange">+0 from previous period</p>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon"></div>
+                    <div class="stat-content">
+                        <h3 class="stat-value" id="estimatedRevenue">0</h3>
+                        <p class="stat-label">Estimated Revenue</p>
+                        <p class="stat-change" id="revenueChange">+0 from previous period</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Charts Section -->
+            <div class="charts-container">
+                <div class="chart-card">
+                    <h3 class="chart-title"> Visits Over Time</h3>
+                    <canvas id="visitsChart"></canvas>
+                </div>
+                
+                <div class="chart-card">
+                    <h3 class="chart-title"> User Growth</h3>
+                    <canvas id="usersChart"></canvas>
+                </div>
+                
+                <div class="chart-card">
+                    <h3 class="chart-title"> Subscriptions</h3>
+                    <canvas id="subscriptionsChart"></canvas>
+                </div>
+                
+                <div class="chart-card">
+                    <h3 class="chart-title"> Revenue</h3>
+                    <canvas id="revenueChart"></canvas>
+                </div>
+            </div>
+        </div>
+
+
+
+    </div>
+
+    <!-- MESSAGE -->
+    <div class="success-animation" id="messageBox"></div>
+
+    <!-- SUCCESS PAGE (aprs paiement Stripe) -->
+    <div class="success-container" id="successPage" style="display: none;">
+        <div class="success-box">
+            <div class="success-icon"></div>
+            <h1 class="success-title">Payment Successful!</h1>
+            <p class="success-message">
+                Welcome to LuaQuest Premium!<br>
+                Your account has been upgraded and you now have access to all chapters and features.
+            </p>
+            <button class="success-btn" onclick="continueAfterPayment()">Start Learning </button>
+        </div>
+    </div>
+
+    <!-- Firebase Scripts -->
+    <!--  Load Firebase SDKs in correct order -->
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-storage-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-functions-compat.js"></script>
+    
+    <!-- Error Handler (must load before other scripts) -->
+    <script src="js/errorHandler.js"></script>
+    
+    <script>
+        // Initialize Firebase once (used by all scripts)
+        if (!firebase.apps.length) {
+            firebase.initializeApp({
+                apiKey: "AIzaSyCdec8qpb4Ff53MgoiPrXbPjCiJeQEVPUU",
+                authDomain: "luaquest-c63ed.firebaseapp.com",
+                projectId: "luaquest-c63ed",
+                storageBucket: "luaquest-c63ed.firebasestorage.app",
+                messagingSenderId: "493510886932",
+                appId: "1:493510886932:web:40b8bfa968932344668901"
+            });
+            
+            // Use Firebase Functions directly (CORS is auto-handled by .onCall)
+            firebase.functions();
+        }
+        
+        console.log('🔥 Firebase initialized');
+    </script>
+    
+    <!-- Sequential script loading: Firebase config first, then content, then app, then auth -->
+    <script type="module" src="firebase-config.js"></script>
+    <script src="content.js"></script>
+    <script src="app.js"></script>
+    <script type="module" src="firebase-auth.js"></script>
+    <script>
+        //  SCURIS - Grer le retour de Stripe (webhook active le premium automatiquement)
+        window.addEventListener('DOMContentLoaded', async function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const sessionId = urlParams.get('session_id');
+            
+            if (sessionId) {
+                console.log(' Payment successful - Session ID:', sessionId);
+                
+                // Afficher la page de succs (pas de redirection auto)
+                document.getElementById('loginScreen').style.display = 'none';
+                document.getElementById('successPage').style.display = 'flex';
+            }
+        });
+        
+        async function continueAfterPayment() {
+            console.log(' Loading premium status from Firestore...');
+            
+            try {
+                // Attendre que l'utilisateur soit authentifi
+                const user = await new Promise((resolve) => {
+                    const unsubscribe = firebase.auth().onAuthStateChanged((user) => {
+                        unsubscribe();
+                        resolve(user);
+                    });
+                });
+                
+                if (user) {
+                    // Attendre 2 secondes pour que le webhook Stripe traite le paiement
+                    await new Promise(resolve => setTimeout(resolve, 2000));
+                    
+                    // Forcer le rechargement depuis Firestore
+                    const userRef = firebase.firestore().collection('users').doc(user.uid);
+                    const userDoc = await userRef.get();
+                    
+                    if (userDoc.exists) {
+                        const userData = userDoc.data();
+                        console.log(' Premium status:', userData.isPremium);
+                        
+                        // Sauvegarder dans localStorage
+                        localStorage.setItem('luaquestProgress', JSON.stringify(userData));
+                    }
+                }
+            } catch (error) {
+                console.error(' Error loading status:', error);
+            }
+            
+            // Rediriger vers la page d'accueil
+            window.location.href = 'index.html';
+        }
+    </script>
+</body>
+</html>
+
+

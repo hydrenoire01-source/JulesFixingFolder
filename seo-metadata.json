@@ -1,0 +1,58 @@
+{
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Lua Fundamentals",
+      "seoTitle": "Lua Fundamentals - Learn Lua Basics for Roblox",
+      "seoDescription": "Master Lua basics including variables, data types, and control flow. Start your Roblox game development journey with LuaQuest.",
+      "keywords": ["Lua basics", "Lua variables", "Lua data types", "Lua control flow", "Roblox scripting"],
+      "canonicalUrl": "https://luaquest.com/chapters/lua-fundamentals"
+    },
+    {
+      "id": 2,
+      "title": "Functions & Scope",
+      "seoTitle": "Lua Functions & Scope - Advanced Scripting Techniques",
+      "seoDescription": "Learn how to create and use functions in Lua. Understand scope, parameters, and return values for better Roblox scripting.",
+      "keywords": ["Lua functions", "Lua scope", "function parameters", "return values", "function design"],
+      "canonicalUrl": "https://luaquest.com/chapters/functions-and-scope"
+    },
+    {
+      "id": 3,
+      "title": "Tables & Data Structures",
+      "seoTitle": "Lua Tables - Master Data Structures for Game Development",
+      "seoDescription": "Understand Lua tables, arrays, and dictionaries. Learn to organize and manage data efficiently in your Roblox games.",
+      "keywords": ["Lua tables", "Lua arrays", "Lua dictionaries", "data structures", "table manipulation"],
+      "canonicalUrl": "https://luaquest.com/chapters/tables-and-data-structures"
+    },
+    {
+      "id": 4,
+      "title": "OOP & Classes",
+      "seoTitle": "Object-Oriented Programming in Lua - Create Reusable Code",
+      "seoDescription": "Master object-oriented programming concepts in Lua. Learn how to create classes and implement inheritance for professional game development.",
+      "keywords": ["Lua OOP", "Lua classes", "Lua inheritance", "object-oriented programming", "metatables"],
+      "canonicalUrl": "https://luaquest.com/chapters/oop-and-classes"
+    },
+    {
+      "id": 5,
+      "title": "Roblox Scripting",
+      "seoTitle": "Roblox Scripting - Build Interactive Games",
+      "seoDescription": "Learn how to script in Roblox Studio. Create interactive game mechanics, handle events, and build professional game features.",
+      "keywords": ["Roblox scripting", "Roblox Studio", "game mechanics", "event handling", "game development"],
+      "canonicalUrl": "https://luaquest.com/chapters/roblox-scripting"
+    },
+    {
+      "id": 6,
+      "title": "Advanced Concepts",
+      "seoTitle": "Advanced Lua Concepts - Professional Development Techniques",
+      "seoDescription": "Explore advanced Lua patterns and techniques. Master coroutines, metatables, and optimization strategies for complex games.",
+      "keywords": ["Lua coroutines", "Lua metatables", "advanced patterns", "performance optimization", "Roblox optimization"],
+      "canonicalUrl": "https://luaquest.com/chapters/advanced-concepts"
+    }
+  ],
+  "platformInfo": {
+    "title": "LuaQuest - Learn Lua for Roblox",
+    "description": "Interactive platform for learning Lua programming and Roblox game development. Master scripting, build games, and launch your developer career.",
+    "keywords": ["learn Lua", "Roblox development", "game scripting", "interactive coding", "developer education"],
+    "url": "https://luaquest.com"
+  }
+}

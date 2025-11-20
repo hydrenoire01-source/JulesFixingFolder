@@ -1,0 +1,42 @@
+# LuaQuest - Lua Learning Platform for Roblox
+# Crawling directives for search engines and AI indexers
+
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /Pfp.png
+Allow: /styles.css
+Allow: /app.js
+Allow: /firebase-*.js
+Allow: /js/
+
+# Disallow private/admin areas if any
+Disallow: /.firebase/
+Disallow: /node_modules/
+Disallow: /functions/
+Disallow: /.env*
+
+# Allow specific crawlers
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Allow LLM crawlers (Claude, GPT, etc.)
+User-agent: CCBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Sitemap location
+Sitemap: https://luaquest.com/sitemap.xml

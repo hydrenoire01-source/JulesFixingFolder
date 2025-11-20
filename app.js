@@ -2,21 +2,12 @@
 console.log('🚀 APP.JS VERSION 2.1 LOADED - ' + new Date().toISOString());
 
 // ===== SYSTEM DATA =====
-let playerData = {
-    gems: 0,
-    streak: 0,
-    lastActivityDate: null,
-    isPremium: false,
-    subscriptionStartDate: null,
-    subscriptionEndDate: null,
-    subscriptionCancelled: false, // New field
-    currentChapter: null,
-    currentLesson: null,
-    currentStep: 0,
-    completedLessons: {},
-    billingPeriod: 'monthly',
-    language: 'en' // 'fr' or 'en'
-};
+// playerData is defined in js/state.js
+if (typeof window.playerData === 'undefined') {
+    console.error('❌ CRITICAL: playerData not found! js/state.js should be loaded first.');
+}
+// Ensure local reference if needed, though global scope handles it
+var playerData = window.playerData;
 
 // ===== NAVIGATION =====
 let currentPage = 'home';

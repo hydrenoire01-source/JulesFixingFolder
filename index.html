@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <!-- Google Tag Manager -->
@@ -8,13 +8,13 @@
     'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
     })(window,document,'script','dataLayer','GTM-M8DND2P8');</script>
     <!-- End Google Tag Manager -->
-    
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Learn Lua programming for Roblox games. Interactive coding lessons, challenges, and community learning platform.">
     <meta name="keywords" content="Lua, Roblox, Programming, Learning, Coding Tutorial">
     <meta name="author" content="LuaQuest Team">
-    
+
     <!-- Open Graph Meta Tags for Social Media -->
     <meta property="og:title" content="LuaQuest - Learn Lua for Roblox">
     <meta property="og:description" content="Interactive platform to learn Lua programming for Roblox. Start coding today!">
@@ -23,26 +23,26 @@
     <meta property="og:image" content="/Pfp2.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    
+
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="LuaQuest - Learn Lua for Roblox">
     <meta name="twitter:description" content="Interactive platform to learn Lua programming for Roblox. Start coding today!">
     <meta name="twitter:image" content="/Pfp2.png">
-    
+
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="/Pfp2.png">
     <link rel="apple-touch-icon" href="/Pfp2.png">
-    
+
     <!-- Canonical URL -->
     <link rel="canonical" href="https://luaquest.com/">
-    
+
     <!-- Additional SEO Meta Tags -->
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <meta name="language" content="English">
     <meta name="revisit-after" content="7 days">
     <meta name="rating" content="general">
-    
+
     <!-- Schema.org JSON-LD Structured Data -->
     <script type="application/ld+json">
     {
@@ -64,7 +64,7 @@
         }
     }
     </script>
-    
+
     <!-- Schema.org Course Schema -->
     <script type="application/ld+json">
     {
@@ -95,7 +95,7 @@
         ]
     }
     </script>
-    
+
     <!-- Schema.org Website Schema -->
     <script type="application/ld+json">
     {
@@ -114,7 +114,7 @@
         }
     }
     </script>
-    
+
     <title>LuaQuest - Learn Lua for Roblox</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="manifest" href="/manifest.json">
@@ -124,31 +124,31 @@
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M8DND2P8"
     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
-    
+
     <!-- LOGIN SCREEN -->
     <div class="login-screen" id="loginScreen">
         <div class="login-container">
             <div class="logo">LuaQuest</div>
             <h1 class="welcome-text">Welcome back!</h1>
-            
+
             <form onsubmit="handleLogin(event)">
                 <div class="form-group">
                     <label class="input-label">Your e-mail</label>
                     <input type="email" class="login-input" placeholder="your@email.com" required>
                 </div>
-                
+
                 <div class="form-group">
                     <label class="input-label">Password</label>
                     <input type="password" class="login-input" placeholder="Your password" required>
                 </div>
-                
+
                 <button type="submit" class="login-button">Log in</button>
             </form>
-            
+
             <div class="divider">
                 <span>or</span>
             </div>
-            
+
             <button type="button" class="google-signin-btn" onclick="handleGoogleSignIn()">
                 <svg width="18" height="18" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg">
                     <path fill="#4285F4" d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844c-.209 1.125-.843 2.078-1.796 2.717v2.258h2.908c1.702-1.567 2.684-3.875 2.684-6.615z"/>
@@ -158,13 +158,13 @@
                 </svg>
                 Continue with Google
             </button>
-            
+
             <div class="login-links">
                 <a href="#" class="login-link" onclick="showForgotPasswordScreen()">
                     Forgot password?
                 </a>
             </div>
-            
+
             <div class="login-links">
                 <a href="#" class="login-link" onclick="showSignupScreen()">
                     Don't have an account? Create an account
@@ -185,11 +185,11 @@
                 <div class="mascotte-vfx"></div>
                 <div class="mascotte-vfx"></div>
                 <div class="mascotte-vfx"></div>
-                
+
                 <!-- EYEBROWS -->
                 <div class="mascotte-eyebrow mascotte-eyebrow-left"></div>
                 <div class="mascotte-eyebrow mascotte-eyebrow-right"></div>
-                
+
                 <!-- EYES -->
                 <div class="mascotte-eye mascotte-eye-left" id="eyeLeft">
                     <div class="mascotte-pupil"></div>
@@ -197,13 +197,13 @@
                 <div class="mascotte-eye mascotte-eye-right" id="eyeRight">
                     <div class="mascotte-pupil"></div>
                 </div>
-                
+
                 <!-- SMILE (NORMAL STATE) -->
                 <div class="mascotte-smile" id="normalSmile"></div>
-                
+
                 <!-- GRIMACE (ANGRY STATE) -->
                 <div class="mascotte-grimace" id="angryGrimace"></div>
-                
+
                 <!-- MESSAGE BUBBLE -->
                 <div class="mascotte-bubble" id="mascotteBubble">
                     <div class="mascotte-bubble-content" id="mascotteBubbleContent"></div>
@@ -220,7 +220,7 @@
             <div class="logo">LuaQuest</div>
             <h1 class="welcome-text">Create your account</h1>
             <p class="signup-subtitle">Start your coding journey today!</p>
-            
+
             <form onsubmit="handleSignup(event)">
                 <div class="form-group">
                     <label class="input-label">Full Name</label>
@@ -231,7 +231,7 @@
                     <label class="input-label">Your e-mail</label>
                     <input type="email" id="signupEmail" class="login-input" placeholder="your@email.com" required>
                 </div>
-                
+
                 <div class="form-group">
                     <label class="input-label">Password</label>
                     <input type="password" id="signupPassword" class="login-input" placeholder="At least 8 characters" required minlength="8">
@@ -256,14 +256,14 @@
                         <span>Send me tips, updates, and special offers</span>
                     </label>
                 </div>
-                
+
                 <button type="submit" class="login-button">Create Account</button>
             </form>
-            
+
             <div class="divider">
                 <span>or</span>
             </div>
-            
+
             <button type="button" class="google-signin-btn" onclick="handleGoogleSignIn()">
                 <svg width="18" height="18" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg">
                     <path fill="#4285F4" d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844c-.209 1.125-.843 2.078-1.796 2.717v2.258h2.908c1.702-1.567 2.684-3.875 2.684-6.615z"/>
@@ -273,7 +273,7 @@
                 </svg>
                 Continue with Google
             </button>
-            
+
             <div class="login-links">
                 <a href="#" class="login-link" onclick="showLoginScreen()">
                     Already have an account? Log in
@@ -288,16 +288,16 @@
             <div class="logo">LuaQuest</div>
             <h1 class="welcome-text">Reset your password</h1>
             <p class="signup-subtitle">Enter your email to receive a verification code</p>
-            
+
             <form onsubmit="sendResetCode(event)">
                 <div class="form-group">
                     <label class="input-label">Your e-mail</label>
                     <input type="email" id="resetEmail" class="login-input" placeholder="your@email.com" required>
                 </div>
-                
+
                 <button type="submit" class="login-button">Send Code</button>
             </form>
-            
+
             <div class="login-links">
                 <a href="#" class="login-link" onclick="showLoginScreen()">
                     Back to login
@@ -313,16 +313,16 @@
             <h1 class="welcome-text">Enter verification code</h1>
             <p class="signup-subtitle" id="codeSentTo">We sent a 6-digit code to your email</p>
             <p class="signup-subtitle" style="color: #999; font-size: 14px; margin-top: -10px;">Check your spam folder if you don't see it</p>
-            
+
             <form onsubmit="verifyResetCode(event)">
                 <div class="form-group">
                     <label class="input-label">6-digit code</label>
                     <input type="text" id="verificationCode" class="login-input" placeholder="000000" required maxlength="6" pattern="[0-9]{6}">
                 </div>
-                
+
                 <button type="submit" class="login-button">Verify Code</button>
             </form>
-            
+
             <div class="login-links">
                 <a href="#" class="login-link" onclick="sendResetCode(event, true)">
                     Resend code
@@ -340,18 +340,18 @@
             <div class="logo">LuaQuest</div>
             <h1 class="welcome-text">Set new password</h1>
             <p class="signup-subtitle">Choose a strong password for your account</p>
-            
+
             <form onsubmit="resetPassword(event)">
                 <div class="form-group">
                     <label class="input-label">New Password</label>
                     <input type="password" id="newPassword" class="login-input" placeholder="At least 8 characters" required minlength="8">
                 </div>
-                
+
                 <div class="form-group">
                     <label class="input-label">Confirm New Password</label>
                     <input type="password" id="confirmNewPassword" class="login-input" placeholder="Re-enter your password" required minlength="8">
                 </div>
-                
+
                 <button type="submit" class="login-button">Reset Password</button>
             </form>
         </div>
@@ -363,21 +363,21 @@
             <div class="logo">LuaQuest</div>
             <h1 class="welcome-text">Set a password</h1>
             <p class="signup-subtitle">Create a password to also login with email instead of Google</p>
-            
+
             <form onsubmit="setPasswordAfterGoogle(event)">
                 <div class="form-group">
                     <label class="input-label">Create Password</label>
                     <input type="password" id="googleAccountPassword" class="login-input" placeholder="At least 8 characters" minlength="8">
                 </div>
-                
+
                 <div class="form-group">
                     <label class="input-label">Confirm Password</label>
                     <input type="password" id="googleAccountConfirmPassword" class="login-input" placeholder="Re-enter your password" minlength="8">
                 </div>
-                
+
                 <button type="submit" class="login-button">Set Password</button>
             </form>
-            
+
             <div class="login-links">
                 <a href="#" class="login-link" onclick="skipPasswordSetup()">
                     Skip for now
@@ -398,14 +398,14 @@
                         <a href="#" class="nav-link" onclick="navigateTo('about', event)">About Us</a>
                     </nav>
                 </div>
-                
+
                 <div class="header-right">
                     <a href="https://discord.gg/USht4HBnkT" target="_blank" class="discord-btn" title="Join our Discord">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
                             <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515a.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0a12.64 12.64 0 0 0-.617-1.25a.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057a19.9 19.9 0 0 0 5.993 3.03a.078.078 0 0 0 .084-.028a14.09 14.09 0 0 0 1.226-1.994a.076.076 0 0 0-.041-.106a13.107 13.107 0 0 1-1.872-.892a.077.077 0 0 1-.008-.128a10.2 10.2 0 0 0 .372-.292a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127a12.299 12.299 0 0 1-1.873.892a.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028a19.839 19.839 0 0 0 6.002-3.03a.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419c0-1.333.956-2.419 2.157-2.419c1.21 0 2.176 1.096 2.157 2.42c0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419c0-1.333.955-2.419 2.157-2.419c1.21 0 2.176 1.096 2.157 2.42c0 1.333-.946 2.418-2.157 2.418z"/>
                         </svg>
                     </a>
-                    
+
                     <button class="upgrade-btn" id="headerUpgradeBtn" onclick="openPricingPage()">Premium Member</button>
 
                     <div class="profile-menu">
@@ -442,7 +442,7 @@
                         <button class="hero-secondary-btn" onclick="navigateTo('about', null)">About Us</button>
                     </div>
                 </div>
-                
+
                 <div class="hero-illustration" id="heroIllustration">
                     <!-- CODE EDITOR PREVIEW -->
                     <div class="code-window" id="codeWindow">
@@ -483,7 +483,7 @@
             <div class="page-header" id="playgroundMainTitle">
                 <h1 class="career-title">Playground</h1>
             </div>
-            
+
             <!-- Playground Mode Selection -->
             <div class="playground-tabs" id="playgroundModeSelection">
                 <button class="playground-tab" onclick="openLuaCampaign()">
@@ -497,7 +497,7 @@
                     <span class="tab-desc">Play against each other</span>
                 </button>
             </div>
-            
+
             <!-- Lua Campaign Content (Hidden by default) -->
             <div id="lua-campaign-content" class="playground-mode-content" style="display: none;">
                 <button class="back-button" onclick="backToPlaygroundSelection()">
@@ -567,20 +567,20 @@
                 <h2 class="chapter-detail-title" id="chapterDetailTitle"></h2>
                 <div class="chapter-progress-header" id="chapterProgressHeader">0/0</div>
             </div>
-            
+
             <div class="chapter-detail-content">
                 <div class="section-info">
                     <h3 class="section-label">SECTION</h3>
                     <h2 class="section-title" id="sectionTitle"></h2>
                     <p class="section-desc" id="sectionDesc"></p>
                     <div class="section-progress" id="sectionProgress"></div>
-                    
+
                     <div class="section-project" id="sectionProject">
                         <h3 class="project-label">SECTION PROJECT</h3>
                         <div class="project-card" id="projectCard"></div>
                     </div>
                 </div>
-                
+
                 <div class="lessons-list">
                     <h3 class="lessons-label">LESSONS</h3>
                     <div id="lessonsList"></div>
@@ -601,9 +601,9 @@
                     <button class="nav-arrow" id="nextArrow" onclick="nextStep()" disabled>→</button>
                 </div>
             </div>
-            
+
             <div class="lesson-content" id="lessonContent"></div>
-            
+
             <div class="lesson-footer">
                 <button class="continue-btn" id="continueBtn" onclick="handleContinue()">
                     Continue <span class="shortcut">Ctrl+</span>
@@ -615,22 +615,22 @@
         <div class="settings-page page-container" id="settingsPage" style="display:none;">
             <button class="back-btn" onclick="closeOverlayPages()"></button>
             <h1 class="page-title"> Settings</h1>
-            
+
             <div class="settings-section" id="profileSection">
                 <h2 class="section-title-settings">My Profile</h2>
-                
+
                 <div class="profile-bubble">
                     <div class="profile-bubble-header">
                         <div class="profile-bubble-pic" id="profileBubblePic"></div>
                         <button class="edit-profile-pic-btn" onclick="openProfilePictureModal()"> Edit</button>
                     </div>
-                    
+
                     <div class="profile-bubble-info">
                         <div class="profile-info-row">
                             <span class="profile-info-label">Email</span>
                             <span class="profile-info-value" id="profileEmailDisplay">Loading...</span>
                         </div>
-                        
+
                         <div class="profile-info-row">
                             <span class="profile-info-label">Overall Progress</span>
                             <div class="profile-progress-bar">
@@ -664,13 +664,13 @@
                     </div>
                 </div>
             </div>
-            
+
             <!-- PROFILE PICTURE MODAL -->
             <div class="modal-overlay" id="profilePictureModal" onclick="closeProfilePictureModal()" style="display: none;">
                 <div class="modal-content" onclick="event.stopPropagation()">
                     <button class="modal-close" onclick="closeProfilePictureModal()"></button>
                     <h2 class="modal-title">Edit Profile Picture</h2>
-                    
+
                     <div class="profile-pic-options-buttons">
                         <button class="option-btn choose-btn" onclick="showEmojiGallery()">
                             <span class="option-icon"></span>
@@ -681,12 +681,12 @@
                             <span class="option-text">Import</span>
                         </button>
                     </div>
-                    
+
                     <!-- EMOJI GALLERY -->
                     <div class="emoji-gallery" id="emojiGallery" style="display: none;">
                         <div class="emoji-grid" id="emojiGrid"></div>
                     </div>
-                    
+
                     <!-- IMAGE EDITOR -->
                     <div class="image-editor" id="imageEditor" style="display: none;">
                         <div class="editor-canvas">
@@ -697,7 +697,7 @@
                         <div class="editor-controls">
                             <label class="slider-label">Zoom</label>
                             <input type="range" id="zoomSlider" min="1" max="3" step="0.1" value="1" class="editor-slider" oninput="updateImagePreview()">
-                            
+
                             <p class="pan-hint" style="margin-top: 15px; font-size: 12px; color: #999; text-align: center;">Drag the image when zoomed in</p>
                         </div>
                         <div class="editor-actions">
@@ -705,16 +705,16 @@
                             <button class="apply-btn" onclick="applyImageCrop()">Apply</button>
                         </div>
                     </div>
-                    
+
                     <input type="file" id="imageInput" accept="image/*" style="display: none;" onchange="handleImageUpload(event)">
                 </div>
             </div>
-            
+
             <!-- CANCEL SUBSCRIPTION MODAL -->
             <div class="modal-overlay" id="cancelSubscriptionModal" onclick="closeCancelSubscriptionModal(event)" style="display: none;">
                 <div class="modal-content-subscription" onclick="event.stopPropagation()">
                     <button class="modal-close" onclick="closeCancelSubscriptionModal(event); return false;"></button>
-                    
+
                     <div class="cancel-sub-container">
                         <!-- LEFT: Sad Mascotte (Same structure as login mascotte) -->
                         <div class="cancel-sub-mascotte">
@@ -728,11 +728,11 @@
                                 <div class="mascotte-vfx"></div>
                                 <div class="mascotte-vfx"></div>
                                 <div class="mascotte-vfx"></div>
-                                
+
                                 <!-- EYEBROWS -->
                                 <div class="mascotte-eyebrow mascotte-eyebrow-left"></div>
                                 <div class="mascotte-eyebrow mascotte-eyebrow-right"></div>
-                                
+
                                 <!-- EYES -->
                                 <div class="mascotte-eye mascotte-eye-left">
                                     <div class="mascotte-pupil"></div>
@@ -740,31 +740,31 @@
                                 <div class="mascotte-eye mascotte-eye-right">
                                     <div class="mascotte-pupil"></div>
                                 </div>
-                                
+
                                 <!-- SMILE (NORMAL) -->
                                 <div class="mascotte-smile"></div>
-                                
+
                                 <!-- SAD MOUTH (GRIMACE - UPSIDE DOWN) -->
                                 <div class="mascotte-sad-mouth"></div>
-                                
+
                                 <!-- MESSAGE BUBBLE -->
                                 <div class="mascotte-bubble sad-bubble">
                                     <div class="mascotte-bubble-content">We'll miss you! </div>
                                 </div>
                             </div>
                         </div>
-                        
+
                         <!-- RIGHT: Modules Info & Actions -->
                         <div class="cancel-sub-info">
                             <h3 class="cancel-sub-title">Wait, before you go...</h3>
-                            
+
                             <div class="modules-counter">
                                 <div class="modules-number" id="modulesLeft">0</div>
                                 <div class="modules-text" id="modulesText">You still have 0 modules left before mastering Lua</div>
                             </div>
-                            
+
                             <p class="cancel-sub-message">You're so close to completing your Lua journey! Continue learning and unlock all the secrets of Roblox scripting.</p>
-                            
+
                             <div class="cancel-sub-actions">
                                 <button class="keep-sub-btn" onclick="closeCancelSubscriptionModal(event); return false;">Keep Learning </button>
                                 <button class="cancel-sub-link" onclick="cancelSubscription()">
@@ -775,10 +775,10 @@
                     </div>
                 </div>
             </div>
-            
+
             <div class="settings-section" style="margin-top: 30px;">
                 <h2 class="section-title-settings" style="color: #ff4444;">Delete Account</h2>
-                
+
                 <div class="subscription-info">
                     <div class="subscription-card" style="border-color: #ff4444;">
                         <p style="color: #999; margin-bottom: 20px;">Permanently delete your account and all associated data. This action cannot be undone.</p>
@@ -845,14 +845,14 @@
                 <h1 class="page-title"> Questions & Answers</h1>
                 <p class="faq-subtitle">Everything you need to know about LuaQuest</p>
             </div>
-            
+
             <div class="faq-categories">
                 <button class="faq-category-btn active" onclick="filterFAQ('all')">All</button>
                 <button class="faq-category-btn" onclick="filterFAQ('getting-started')">Getting Started</button>
                 <button class="faq-category-btn" onclick="filterFAQ('subscription')">Subscription</button>
                 <button class="faq-category-btn" onclick="filterFAQ('technical')">Technical</button>
             </div>
-            
+
             <div class="faq-content">
                 <!-- Getting Started -->
                 <div class="faq-item" data-category="getting-started" onclick="toggleFAQ(this)">
@@ -1126,7 +1126,7 @@
         <div class="admin-page page-container" id="adminPage" style="display:none;">
             <h1 class="page-title"> Admin Dashboard</h1>
             <p class="admin-subtitle">Real-time statistics for LuaQuest</p>
-            
+
             <!-- Time Period Filter -->
             <div class="time-filter">
                 <button class="time-btn active" onclick="changeTimePeriod('today')">Today</button>
@@ -1135,7 +1135,7 @@
                 <button class="time-btn" onclick="changeTimePeriod('year')">Year</button>
                 <button class="time-btn" onclick="changeTimePeriod('all')">All Time</button>
             </div>
-            
+
             <!-- Statistics Cards -->
             <div class="stats-grid">
                 <div class="stat-card">
@@ -1146,7 +1146,7 @@
                         <p class="stat-change" id="visitsChange">+0 from previous period</p>
                     </div>
                 </div>
-                
+
                 <div class="stat-card">
                     <div class="stat-icon"></div>
                     <div class="stat-content">
@@ -1155,7 +1155,7 @@
                         <p class="stat-change" id="usersChange">+0 from previous period</p>
                     </div>
                 </div>
-                
+
                 <div class="stat-card">
                     <div class="stat-icon"></div>
                     <div class="stat-content">
@@ -1164,7 +1164,7 @@
                         <p class="stat-change" id="subsChange">+0 from previous period</p>
                     </div>
                 </div>
-                
+
                 <div class="stat-card">
                     <div class="stat-icon"></div>
                     <div class="stat-content">
@@ -1174,24 +1174,24 @@
                     </div>
                 </div>
             </div>
-            
+
             <!-- Charts Section -->
             <div class="charts-container">
                 <div class="chart-card">
                     <h3 class="chart-title"> Visits Over Time</h3>
                     <canvas id="visitsChart"></canvas>
                 </div>
-                
+
                 <div class="chart-card">
                     <h3 class="chart-title"> User Growth</h3>
                     <canvas id="usersChart"></canvas>
                 </div>
-                
+
                 <div class="chart-card">
                     <h3 class="chart-title"> Subscriptions</h3>
                     <canvas id="subscriptionsChart"></canvas>
                 </div>
-                
+
                 <div class="chart-card">
                     <h3 class="chart-title"> Revenue</h3>
                     <canvas id="revenueChart"></canvas>
@@ -1219,59 +1219,50 @@
         </div>
     </div>
 
-    <!-- Firebase Scripts -->
-    <!--  Load Firebase SDKs in correct order -->
-    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-storage-compat.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-functions-compat.js"></script>
-    
-    <!-- Error Handler (must load before other scripts) -->
-    <script src="js/errorHandler.js"></script>
-    
-    <script>
-        // Initialize Firebase once (used by all scripts)
-        if (!firebase.apps.length) {
-            firebase.initializeApp({
-                apiKey: "AIzaSyCdec8qpb4Ff53MgoiPrXbPjCiJeQEVPUU",
-                authDomain: "luaquest-c63ed.firebaseapp.com",
-                projectId: "luaquest-c63ed",
-                storageBucket: "luaquest-c63ed.firebasestorage.app",
-                messagingSenderId: "493510886932",
-                appId: "1:493510886932:web:40b8bfa968932344668901"
-            });
-            
-            // Use Firebase Functions directly (CORS is auto-handled by .onCall)
-            firebase.functions();
-        }
-        
-        console.log('🔥 Firebase initialized');
-    </script>
-    
-    <!-- Sequential script loading: Firebase config first, then content, then app, then auth -->
-    <script type="module" src="firebase-config.js"></script>
-    <script src="content.js"></script>
-    <script src="app.js"></script>
-    <script type="module" src="firebase-auth.js"></script>
+    <!-- Scripts -->
+    <!-- 1. Global State (Lightweight) -->
+    <script src="js/state.js" defer></script>
+
+    <!-- 2. Error Handler -->
+    <script src="js/errorHandler.js" defer></script>
+
+    <!-- 3. Firebase SDKs -->
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js" defer></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js" defer></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js" defer></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-storage-compat.js" defer></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-functions-compat.js" defer></script>
+
+    <!-- 4. Firebase Initialization -->
+    <script src="firebase-config.js" defer></script>
+
+    <!-- 5. Content (Large Data) - Deferred to prevent blocking -->
+    <script src="content.js" defer></script>
+
+    <!-- 6. Application Logic -->
+    <script src="app.js" defer></script>
+
+    <!-- 7. Authentication Logic -->
+    <script src="firebase-auth.js" defer></script>
+
     <script>
         //  SCURIS - Grer le retour de Stripe (webhook active le premium automatiquement)
         window.addEventListener('DOMContentLoaded', async function() {
             const urlParams = new URLSearchParams(window.location.search);
             const sessionId = urlParams.get('session_id');
-            
+
             if (sessionId) {
                 console.log(' Payment successful - Session ID:', sessionId);
-                
+
                 // Afficher la page de succs (pas de redirection auto)
                 document.getElementById('loginScreen').style.display = 'none';
                 document.getElementById('successPage').style.display = 'flex';
             }
         });
-        
+
         async function continueAfterPayment() {
             console.log(' Loading premium status from Firestore...');
-            
+
             try {
                 // Attendre que l'utilisateur soit authentifi
                 const user = await new Promise((resolve) => {
@@ -1280,19 +1271,19 @@
                         resolve(user);
                     });
                 });
-                
+
                 if (user) {
                     // Attendre 2 secondes pour que le webhook Stripe traite le paiement
                     await new Promise(resolve => setTimeout(resolve, 2000));
-                    
+
                     // Forcer le rechargement depuis Firestore
                     const userRef = firebase.firestore().collection('users').doc(user.uid);
                     const userDoc = await userRef.get();
-                    
+
                     if (userDoc.exists) {
                         const userData = userDoc.data();
                         console.log(' Premium status:', userData.isPremium);
-                        
+
                         // Sauvegarder dans localStorage
                         localStorage.setItem('luaquestProgress', JSON.stringify(userData));
                     }
@@ -1300,12 +1291,10 @@
             } catch (error) {
                 console.error(' Error loading status:', error);
             }
-            
+
             // Rediriger vers la page d'accueil
             window.location.href = 'index.html';
         }
     </script>
 </body>
 </html>
-
-
